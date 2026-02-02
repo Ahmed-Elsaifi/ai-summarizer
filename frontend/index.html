@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Summarizer | ScienceWerx Task</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>AI Summarizer</h1>
+        <p class="subtitle">Concise summaries powered by ScienceWerx </p>
+
+        <div class="input-group">
+            <label for="textInput">Original Text</label>
+            <textarea id="textInput" placeholder="Paste your long text here..."></textarea>
+        </div>
+
+        <button id="summarizeBtn">Summarize Now</button>
+
+        <div id="resultArea" class="result-area">
+            <div class="result-title">✨ Summary:</div>
+            <div id="resultContent" class="result-content"></div>
+        </div>
+        <div class="history-section">
+        <div class="history-title">Recent Summaries</div>
+        <div id="historyList">
+            </div>
+    </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
