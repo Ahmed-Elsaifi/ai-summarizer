@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI Summarizer | ScienceWerx Task</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 </head>
 <body>
 
@@ -22,6 +23,7 @@
         <div id="resultArea" class="result-area">
             <div class="result-title">✨ Summary:</div>
             <div id="resultContent" class="result-content"></div>
+            <button onclick="downloadSummaryPDF()" class="pdf-btn">📄 Download as PDF</button>
         </div>
         <div class="history-section">
         <div class="history-title">Recent Summaries</div>

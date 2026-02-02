@@ -151,7 +151,13 @@ button:disabled {
     border: 1px solid #e2e8f0;
     transition: all 0.2s ease;
 }
-
+@media (max-width: 640px) {
+    .history-item {
+        flex-direction: column; /* يخلي العناصر تحت بعض */
+        align-items: flex-start; /* يبدأ الكلام من الشمال بدل السنتر */
+        gap: 10px; /* مسافة بسيطة بين النص وزرار المسح */
+    }
+}
 .history-item:hover {
     background: #f8fafc;
     border-color: var(--primary);
